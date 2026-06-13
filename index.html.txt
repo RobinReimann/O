@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <title>O</title>
+
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: black;
+            color: white;
+            font-family: Arial;
+        }
+
+        h1 {
+            font-size: 120px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>O</h1>
+
+</body>
+</html>
